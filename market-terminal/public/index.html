@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meridian Terminal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="topbar">
+    <span class="brand">MERIDIAN</span>
+    <div id="cmdwrap">
+      <input id="cmd" autocomplete="off" spellcheck="false" placeholder="TYPE TICKER OR FUNCTION · E.G.  AAPL CHART  ·  WORLD  ·  HELP">
+      <div id="suggest"></div>
+    </div>
+    <div id="clocks"></div>
+    <span id="conn" class="conn">● CONNECTING</span>
+  </header>
+  <div id="tape"><div class="track"></div></div>
+  <main id="grid" data-layout="4"></main>
+  <footer id="statusbar">
+    <span class="keys"><b>F1</b> HELP <b>ALT+1-6</b> PANEL <b>MAX</b> ZOOM <b>LAYOUT 1|2|4|6</b></span>
+    <span id="status-msg"></span>
+    <span class="sim">SIMULATED MARKET DATA — NOT FOR TRADING</span>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

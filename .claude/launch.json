@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "market-terminal",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["market-terminal/server/index.js"],
+      "port": 8787
+    }
+  ]
+}

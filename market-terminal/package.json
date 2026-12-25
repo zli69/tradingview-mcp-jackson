@@ -1,0 +1,14 @@
+{
+  "name": "meridian-terminal",
+  "version": "0.1.0",
+  "description": "Terminal-style market workstation: Node server streaming simulated multi-asset data to a browser client",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "ws": ">=7.5.0"
+  }
+}
